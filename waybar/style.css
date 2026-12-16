@@ -48,17 +48,12 @@ window#waybar {
 #cpu,
 #memory,
 #workspaces,
-#tray,
-#backlight {
+#tray {
     background: #1e1e2e;
     padding: 0px 10px;
     margin: 3px 0px;
     margin-top: 5px;
     opacity: 0.8;
-}
-
-#backlight {
-    border-radius: 10px 0px 0px 10px;
 }
 
 #tray {
@@ -104,6 +99,7 @@ window#waybar {
 
 #pulseaudio {
     color: #a6adc8;
+    border-radius: 10px;
     border-left: 0px;
     border-right: 0px;
 }
